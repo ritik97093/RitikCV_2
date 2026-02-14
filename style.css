@@ -1,0 +1,77 @@
+.pi{
+    display: flex;
+    padding: 5px;
+   line-height: 20px;
+   margin-left: 230px;
+   margin-right: 230px;
+}
+.pd{
+    gap: 20px;
+    padding: 5px;
+    margin-left: 230px;
+    margin-right: 230px;
+}
+.pho{
+height: 100px;
+width: 100px;
+    gap: 20px;
+    border-radius: 102%;
+    animation-name: photo;
+    animation-duration: 3s;
+    animation-iteration-count: 10;
+}
+.name{
+    border-bottom: 2px solid black;
+    gap: 20px;
+    padding: px;
+    margin-left: 230px;
+    margin-right: 230px;
+}
+.contact{
+    gap: 20px;
+    display: flex;
+    border-bottom: 1px solid black;
+}
+
+.about{
+    margin: 10px;
+    margin-left: 230px;
+    margin-right: 230px;
+}
+.edu{
+margin: 10px;
+margin-left: 230px;
+margin-right: 230px;
+}
+.details{
+    display: flex;
+    gap:80px
+    
+}
+.skill{
+    margin: 10px;
+    margin-left: 230px;
+    margin-right: 230px;
+}
+.ski{
+    display: flex;
+   
+}
+.last{
+    display: flex;
+    gap: 60px;
+}
+.time{
+    width: 250px;
+
+}
+body{
+    background-color:#0D1B2A;
+    color: white;
+    border: 2px solid violet;
+}
+@keyframes photo{
+    from{
+        transform: translate(-100px);
+    }
+}
